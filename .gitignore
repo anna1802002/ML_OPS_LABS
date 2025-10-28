@@ -1,0 +1,20 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+.venv/
+venv/
+# Tools
+.pytest_cache/
+.ipynb_checkpoints/
+# Artifacts
+model/
+logs/
+# OS
+.DS_Store
+Thumbs.db
+"@ | Out-File -Encoding utf8 .gitignore
